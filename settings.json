@@ -1,10 +1,10 @@
 {
-    "siteTitle": "My Project Title",
-    "siteDescription": "This is the description of my project title",
-    "author": "John Doe",
+    "siteTitle": "rib:bit",
+    "siteDescription": "Extending micro:bit for use as a research tool",
+    "author": false,
     "faviconUrl": "/assets/myfavicon.png",
-    "blogTitle": "Blog",
-    "blogDescription": "Here is the description of the blog part",
+    "blogTitle": "News",
+    "blogDescription": "Latest updates about rib:bit",
     "productionUrl": "https://eleventy-libdoc.netlify.app",
     "customLinks": [
         {
@@ -28,5 +28,7 @@
             "text": "CodePen"
         }
     ],
-    "editThisPageRootUrl": "https://github.com/ita-design-system/eleventy-libdoc/blob/main"
+    "editThisPageRootUrl": "https://github.com/ita-design-system/eleventy-libdoc/blob/main",
+    "siteLogoUrl": "/assets/myfavicon.png",
+    "siteLogoMaxHeight": 100
 }

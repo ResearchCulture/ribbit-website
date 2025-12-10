@@ -176,6 +176,11 @@
                     bradtl-3="md"
                     bradtr-3="md">
                     <li class="d-flex ai-center">
+                       <a  href="/"
+                            class="p-5 | td-none fvs-wght-700 lsp-5 fs-8 tws-balance | c-neutral-900"
+                            title="{{ libdocConfig.siteDescription }}">
+                            {{ libdocConfig.siteTitle }}
+                        </a>
                         {% if libdocConfig.siteLogoUrl != '' %}
                             <a  href="/"
                                 class="pl-5 pt-5 pr-5 | td-none fvs-wght-700 lsp-5 fs-8 tws-balance | c-neutral-900"
@@ -186,13 +191,7 @@
                                     class="maxw-100 w-auto"
                                     style="max-height: {{ libdocConfig.siteLogoMaxHeight }}px">
                             </a>
-                        {% else %}
-                            <a  href="/"
-                                class="p-5 | td-none fvs-wght-700 lsp-5 fs-8 tws-balance | c-neutral-900"
-                                title="{{ libdocConfig.siteDescription }}">
-                                {{ libdocConfig.siteTitle }}
-                            </a>
-                        {% endif %}
+                       {% endif %}
                     </li>
                     {% if libdocConfig.searchEnabled %}
                         <li class="pos-relative z-1" d-none="xs,sm">
@@ -243,13 +242,18 @@
                     {% endif %}
                 </menu>
                 
+                <div id="nav_primary"
+                    class="pos-relative | fg-1 o-auto">
+                    {{ eleventyNavigationMenu }}
+                </div>
+
                 {% if collections.post.size > 0 %}
                     <a  href="/{{ libdocConfig.blogSlug }}/"
                         id="nav_primary_blog_link"
                         {% if pageUrlSplit[1] == libdocConfig.blogSlug %}
                             aria-current="page"
                         {% endif %}
-                        class="d-flex ai-center | pt-5 pb-5 | fvs-wght-500 fs-4 td-none lsp-2 | c-neutral-900 bbwidth-1 bbstyle-dashed bcolor-neutral-500 cur-pointer">
+                        class="d-flex ai-center | pt-0 pb-5 | fvs-wght-500 fs-4 td-none lsp-2 | c-neutral-900 bbwidth-1 bbstyle-dashed bcolor-neutral-500 cur-pointer">
                         {% comment %} <span class="icon-tag-simple | c-primary-500"></span> {% endcomment %}
                         {{ libdocConfig.blogTitle }}
                     </a>
@@ -267,10 +271,6 @@
                     </a>
                 {% endif %}
 
-                <div id="nav_primary"
-                    class="pos-relative | fg-1 o-auto">
-                    {{ eleventyNavigationMenu }}
-                </div>
             </nav>
         </div>
         <main class="pos-relative"
