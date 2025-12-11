@@ -20,7 +20,7 @@
             "text": "Other Link?"
         }
     ],
-    "editThisPageRootUrl": "https://github.com/ita-design-system/eleventy-libdoc/blob/main",
+    "editThisPageRootUrl": false,
     "siteLogoUrl": "/assets/myfavicon.png",
     "siteLogoMaxHeight": 100,
     "showLogos": true
