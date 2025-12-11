@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>rib:bit</title>
+    <subtitle>Extending micro:bit for use as a research tool</subtitle>
+    <link href="feed.xml" rel="self" />
+    <link href="http://localhost:8080//feed.xml" />
+    <updated>2025-05-15T00:00:00Z</updated>
+    <id>http://localhost:8080//feed.xml</id>
+    <author>
+        <name>11ty LibDoc</name>
+    </author>
+        <entry>
+            <title>Example News Post!</title>
+            <link href="http://localhost:8080//posts/example-post/" />
+            <updated>2025-05-15T00:00:00Z</updated>
+            <id>http://localhost:8080//posts/example-post/</id>
+            <author>
+                <name>Glen Dobson</name>
+            </author>
+            <content type="html">
+                
+                    &lt;img src=&quot;https://imagination.lancaster.ac.uk/wp-content/uploads/2025/10/1759094812170.jpeg&quot; alt=&quot;Example News Post!&quot;&gt;
+                &lt;p&gt;&lt;picture class=&quot;eleventy-image&quot;&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__730__.avif 730w, http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__1400__.avif 1400w, http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__1986__.avif 1986w&quot; sizes=&quot;auto&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__730__.webp&quot; alt=&quot;markdown image example&quot; width=&quot;1986&quot; height=&quot;1536&quot; srcset=&quot;http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__730__.webp 730w, http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__1400__.webp 1400w, http://localhost:8080/ribbit-website/posts/example-post/1759094812170-55mYfaQLYz-__1986__.webp 1986w&quot; sizes=&quot;auto&quot;&gt;&lt;/picture&gt;&lt;/p&gt;
+&lt;p&gt;Example news post. There&#39;s not a huge difference with content ofthis type except for the chronological presentation in the &amp;quot;News&amp;quot; section.&lt;/p&gt;
+&lt;p&gt;To use the open graph image (will appear when shared to social media) we need the image URL to reference something already publicly available rather than a local URL. This is available for all pages as an option.&lt;/p&gt;
+</content>
+        </entry>
+</feed>
