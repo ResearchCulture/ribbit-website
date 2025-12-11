@@ -5,30 +5,23 @@
     "faviconUrl": "/assets/myfavicon.png",
     "blogTitle": "News",
     "blogDescription": "Latest updates about rib:bit",
-    "productionUrl": "https://eleventy-libdoc.netlify.app",
+    "productionUrl": "http://localhost:8080/",
     "customLinks": [
         {
             "url": "/feed.xml",
             "text": "Atom feed"
         },
         {
-            "url": "https://github.com/ita-design-system/eleventy-libdoc",
+            "url": "https://github.com/ResearchCulture/ribbit-website",
             "text": "GitHub"
         },
         {
             "url": "#",
-            "text": "Bluesky"
-        },
-        {
-            "url": "#",
-            "text": "LinkedIn"
-        },
-        {
-            "url": "#",
-            "text": "CodePen"
+            "text": "Other Link?"
         }
     ],
     "editThisPageRootUrl": "https://github.com/ita-design-system/eleventy-libdoc/blob/main",
     "siteLogoUrl": "/assets/myfavicon.png",
-    "siteLogoMaxHeight": 100
+    "siteLogoMaxHeight": 100,
+    "showLogos": true
 }

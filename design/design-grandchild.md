@@ -14,4 +14,4 @@ tags:
 > 
 > ― **Grandchild**
 
-Let’s go back to [Design child](/design-child.md "Go back to Design child").
+Let’s go back to [Design child](design/design-child.md "Go back to Design child").

@@ -245,9 +245,7 @@
                 <div id="nav_primary"
                     class="pos-relative | fg-1 o-auto">
                     {{ eleventyNavigationMenu }}
-                </div>
-
-                {% if collections.post.size > 0 %}
+                                    {% if collections.post.size > 0 %}
                     <a  href="/{{ libdocConfig.blogSlug }}/"
                         id="nav_primary_blog_link"
                         {% if pageUrlSplit[1] == libdocConfig.blogSlug %}
@@ -258,6 +256,9 @@
                         {{ libdocConfig.blogTitle }}
                     </a>
                 {% endif %}
+                </div>
+
+
 
                 {% if collections.myTags.size > 0 and libdocConfig.displayTagsListLink %}
                     <a  href="/tags/"
@@ -425,6 +426,32 @@
                         11ty LibDoc {{ libdocUtils.version }}
                     </a>
                 </nav>
+                {% if libdocConfig.showLogos %}
+                    <div class="pt-8 d-flex gap-2"
+                    fd-column="xs,sm"
+                    ai-center="xs,sm"
+                    fd-row="md">
+                        <div>
+                            <img    src="/assets/lu-logo.svg"
+                                    alt="Lancaster University Logo"
+                                    pl-9="xs,sm"
+                                    pr-9="xs,sm">
+                        </div>
+                        <div>
+                            <img    src="/assets/rrp-logo.svg"
+                                    alt="Reimagining Research Practices Logo"
+                                    style="max-height:50px;min-width:150px">
+                        </div>
+                        <div class="d-flex fd-column jc-center">
+                            <img    src="/assets/wellcome_logo.svg"
+                                    alt="Wellcome Logo"
+                                    style="max-height:100px;min-width:50px"
+                                    pt-4="xs, sm"
+                                    >
+                            <div class="fs-2 ta-center pt-1">Funded by Wellcome</span>
+                        </div>
+                    </div>
+                {% endif %}
             </footer>
         </main>
     </div>

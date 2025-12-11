@@ -14,12 +14,12 @@ tags:
 > 
 > ― **Child**
 
-Let’s go back to [main Design page](/design.md "Go back to main Design page") or go to [Design grandchild](/design-grandchild.md "Go to Design grandchild page").
+Let’s go back to [main Design page](design/design.md "Go back to main Design page") or go to [Design grandchild](design/design-grandchild.md "Go to Design grandchild page").
 
 ```markdown
 > Howdy! I am the page child of hello page.
 > 
 > ― **Child**
 
-Let’s go back to [main Design page](/design.md "Go back to main Design page") or go to [Design grandchild](/design-grandchild.md "Go to Design grandchild page").
+Let’s go back to [main Design page](design/design.md "Go back to main Design page") or go to [Design grandchild](design/design-grandchild.md "Go to Design grandchild page").
 ```
